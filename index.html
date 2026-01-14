@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student CRUD App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Student Details</h1>
+
+    <form id="student-form" class="form-container">
+        <div class="row">
+            <input type="text" id="first-name" placeholder="First Name" required />
+            <input type="text" id="middle-name" placeholder="Middle Name" required />
+            <input type="text" id="last-name" placeholder="Last Name" required />
+        </div>
+
+        <div class="row">
+            <input type="number" id="student-id" placeholder="Student ID" required />
+            <input type="number" id="student-age" placeholder="Age" required />
+            <input type="tel" id="student-contact" placeholder="Contact No." required />
+            <input type="text" id="student-address" placeholder="Address" required />
+        </div>
+
+        <button type="submit" id="add-btn">Add Details</button>
+    </form>
+
+
+    <ul id="student-list"></ul>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
